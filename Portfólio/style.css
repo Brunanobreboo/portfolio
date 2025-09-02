@@ -1,0 +1,135 @@
+/*Reset do padrão da página*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/*Estilizações gerais da página*/
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+/*Remover marcador da lista*/
+ul{
+    list-style: none;
+}
+
+/*Estilização da barra de navegaçãp*/
+.navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 30px;
+    color: rgb(255, 255, 255);
+}
+
+/*Alinhar links internos do navbar*/
+.nav-links{
+    display: flex;
+    align-items: center;
+}
+
+/*Espaçamento*/
+.nav-links li{
+    margin: 0 30px;
+   
+}
+
+/*Estilização geral do inicio da pagina*/
+header{
+    width: 100vw;
+    height: 40vh;
+    
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background-image:linear-gradient(to bottom, rgb(245, 133, 163), rgb(245, 133, 163), rgb(255, 255, 255));
+}
+
+/*Conteúdo interno de header*/
+.header-content{
+    margin-bottom: 500px;
+    text-align: center;
+}
+
+/*Estilo do link*/
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+/*Estilo do link de contato*/
+#b {
+    color: rgb(245, 133, 163);
+}
+
+/*Organização dos textos e paragrafos, alinhamento*/
+.sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    padding: 10px 10px 20px 20px;
+  
+}
+
+.sobre p{
+    margin-bottom: 2.5em;
+    max-width: 1000px;
+}
+
+/*Alinhamento dos sites-imagens do portfólio, 2 linhas com 4 colunas*/
+.sites{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    width: 100vw;
+    height: 100vh;
+    gap: 10px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.sites img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid rgb(245, 133, 163);
+}
+
+/*Deixa a imagem com efeito*/
+.sites img:hover{
+    filter: brightness(50%);
+
+}
+
+/*Estilo do contato*/
+.contato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+}
+.contato h2{
+    color: #000000;
+    
+}
+
+/*Gradiente de baixo para cima*/
+footer, .fim{
+    width: 100vw;
+    height: 10vh;
+    background-image:linear-gradient(to bottom,  rgb(255, 255, 255), rgb(245, 133, 163));
+}
